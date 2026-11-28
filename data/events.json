@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-11-27T20:48:00.126502+01:00",
+  "last_check": "2026-11-28T19:41:05.484743+01:00",
   "events": [
     {
       "id": "8017aeda8ac54b5ec0fc5a48d7bb365eb968e052c87d87b1d494db24aa74d6df",
@@ -34,7 +34,9 @@
       "review_status": "ai_verified",
       "review_reason": "Hackathon specifico, data futura 2027-01-22, location Cusano Milanino (area metropolitana Milano)",
       "reviewed_at": "",
-      "alternate_urls": [],
+      "alternate_urls": [
+        "https://www.gianlucaporta.it/mage-os-hackathon-cusano-milanino-2027"
+      ],
       "discovered_at": "2026-11-12T18:41:58.647221+00:00",
       "published_at": "",
       "date_source": "event_jsonld",
