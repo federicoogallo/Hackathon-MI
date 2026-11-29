@@ -17,7 +17,7 @@ The source count describes implemented integrations, not a guarantee that all so
 
 <!-- HACKATHON_TABLE_START -->
 
-> **2 hackathons** coming up in Milan · Last updated: Nov 28, 2026 19:46 CET
+> **2 hackathons** coming up in Milan · Last updated: Nov 29, 2026 20:05 CET
 >
 > **[View the full website](https://hackathon-milano.vercel.app/)** for search, filters and details.
 
