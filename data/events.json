@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-01T00:55:18.503459+01:00",
+  "last_check": "2026-12-02T09:28:57.777455+01:00",
   "events": [
     {
       "id": "8017aeda8ac54b5ec0fc5a48d7bb365eb968e052c87d87b1d494db24aa74d6df",
@@ -46,6 +46,32 @@
         "prompt_version": "b59b713f075f",
         "classified_at": "2026-11-12T18:44:23+00:00",
         "pipeline_commit": "57e8911d0607445d0e51e6543cff5f96489243a5"
+      }
+    },
+    {
+      "id": "b1c8fe45c68a238141e98960381714389d7bce90bde46dac3c7409fc5250e1e3",
+      "title": "Sphere Milano 2027 · Luma",
+      "url": "https://luma.com/z545paaq",
+      "source": "web_search",
+      "description": "Entra nello Sphere, diventa oggi parte del futuro.\nLe candidature sono aperte dal 1 dicembre. Hai tempo fino alla mezzanotte di lunedì 21 dicembre (ore 00:00) per candidarti a Sphere Milano 2027.\nIl 15 gennaio 2027 ci troviamo a Palazzo Bovara, in Corso Venezia 51 a Milano. È un hackathon, cioè una giornata in cui lavori in team su una sfida vera che ti porta un'azienda. Saremo 50+ talenti selezionati dagli atenei di Milano. Partecipare è gratuito.\nCosa farai\n Con il tuo team parti dalla sfida reale di un'azienda e sviluppi una startup che la risolve. Lavori in un team con profili di business, design e tech, insieme a mentor esperti e al referente dell'azienda. Se non hai mai scritto una riga di codice, va bene lo stesso.\n In serata presenti il tuo progetto alla giuria, alle aziende e a tutta la sala.\nPerché ti consiglio di esserci\nMetti le mani su un problema vero di un'azienda.\nLe aziende restano con te tutta la giornata e vedono come lavori.\nFai un'esperienza concreta di imprenditor\nSphere Milano 2027\n​ Le candidature sono aperte dal 1 dicembre. Hai tempo fino alla mezzanotte di lunedì 21 dicembre (ore 00:00) per candidarti a Sphere Milano 2027.\n​ Il 15 gennaio 2027 ci troviamo a Palazzo Bovara, in Corso Venezia 51 a Milano. È un hackathon, cioè una giornata in cui lavori in team su una sfida vera che ti porta un'azienda. Saremo 50+ talenti selezionati dagli atenei di Milano. Partecipare è gratuito.\nIl 15 gennaio 2027 ci troviamo a Palazzo Bovara, in centro a Milano, per Sphere Milano 2027. È un hackathon, cioè una giornata in cui lavori in team su una sfida vera che ti porta un'azienda.",
+      "date_str": "2027-01-15T08:30:00.000+01:00 — 2027-01-15T20:00:00.000+01:00",
+      "location": "Palazzo Bovara, Milano, Lombardia, IT",
+      "organizer": "",
+      "is_hackathon": true,
+      "confidence": 0.97,
+      "review_status": "ai_verified",
+      "review_reason": "Hackathon con data futura (15 gennaio 2027), location esplicita a Milano (Palazzo Bovara), formato di building onsite",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-02T08:29:07.890567+00:00",
+      "published_at": "",
+      "date_source": "event_jsonld",
+      "classification_status": "confirmed",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-02T08:33:00+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       }
     }
   ]

@@ -17,7 +17,7 @@ The source count describes implemented integrations, not a guarantee that all so
 
 <!-- HACKATHON_TABLE_START -->
 
-> **2 hackathons** coming up in Milan · Last updated: Dec 01, 2026 00:57 CET
+> **3 hackathons** coming up in Milan · Last updated: Dec 02, 2026 09:34 CET
 >
 > **[View the full website](https://hackathon-milano.vercel.app/)** for search, filters and details.
 
@@ -25,6 +25,7 @@ The source count describes implemented integrations, not a guarantee that all so
 | --- | --- | --- | --- |
 | [NTT DATA IkigAIverse — Milano](https://www.bo-om.it/nttdata_hackathon/) | 3 Dec 2026 | Sede NTT DATA · Milano | BOOM / NTT DATA |
 | [Mage-OS Hackathon Cusano Milanino](https://www.eventbrite.com/e/mage-os-hackathon-cusano-milanino-tickets-2004670240654) | To verify | 39 Via G. Zucchi, Cusano Milanino | Eventbrite |
+| [Sphere Milano 2027 · Luma](https://luma.com/z545paaq) | To verify | Palazzo Bovara, Milano, Lombardia, IT | Web search |
 
 <!-- HACKATHON_TABLE_END -->
 

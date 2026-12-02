@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:57:50.550519",
+  "updated_at": "2026-12-02T08:34:47.148440",
   "count": 29,
   "candidates": [
     {
@@ -31,35 +31,6 @@
       },
       "queued_at": "2026-11-19T19:26:13.669906+00:00",
       "last_seen_at": "2026-11-19T19:26:13.669906+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
-      "id": "b1c8fe45c68a238141e98960381714389d7bce90bde46dac3c7409fc5250e1e3",
-      "title": "Sphere Milano 2027 · Luma",
-      "url": "https://luma.com/z545paaq",
-      "source": "web_search",
-      "description": "Il 15 gennaio 2027 ci troviamo a Palazzo Bovara, in centro a Milano, per Sphere Milano 2027. È un hackathon, cioè una giornata in cui lavori in team su una sfida vera che ti porta un'azienda.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.96,
-      "review_status": "needs_review",
-      "review_reason": "data evento non verificata dal codice: verifica necessaria",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-11-29T19:00:06.850493+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-29T19:04:08+00:00",
-        "pipeline_commit": "31d9bcb28c90539dafef81ae2bf54d1c18608ad8"
-      },
-      "queued_at": "2026-11-29T19:05:34.930374+00:00",
-      "last_seen_at": "2026-11-29T19:05:34.930374+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -170,32 +141,32 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
-      "id": "6373a2b3b693971d16e7ba5a921f572653bcf632b724d5cca22cde9d2774ab4d",
-      "title": "Call for Solutions – Sustainable Food Systems - Cariplo Factory",
-      "url": "https://cariplofactory.it/en/progetto/call-for-solutions-sustainable-food-systems/",
+      "id": "cfb17acd31f916a8cf1ae69ccdb49abb302f7f0fe4ba000c76b5dc0f872cc903",
+      "title": "Codemotion: conferences, meetups, workshops and a global dev ...",
+      "url": "https://www.codemotion.com/",
       "source": "web_search",
-      "description": "Call for Solutions – Sustainable Food Systems is an initiative launched within the Horizon2020 Food Trails project, designed to develop sustainable, healthy, and inclusive food policies in 11 European cities: Bergamo, Birmingham, Bordeaux Metropole, Copenhagen, Funchal, Grenoble-Alpes Metropole, Groningen, Milan, Thessaloniki, Tirana, and Warsaw.",
+      "description": "Nov 15, 2026 · Codemotion brings developers and tech leaders together: meetups, hackathons, training tours and conferences in Milan, Rome and Madrid, plus the Codemotion Magazine.",
       "date_str": "",
       "location": "",
       "organizer": "",
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Manca data evento e location non specificata; non è chiaro se sia hackathon a Milano",
+      "review_reason": "Sito generale di Codemotion, non un hackathon specifico con data e luogo a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
-      "discovered_at": "2026-11-28T18:42:24.731095+00:00",
+      "discovered_at": "2026-12-02T08:29:26.441238+00:00",
       "published_at": "",
       "date_source": "",
       "classification_status": "insufficient_evidence",
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-28T18:43:24+00:00",
-        "pipeline_commit": "3794ef15aba75556cae372a131c88a409baec441"
+        "classified_at": "2026-12-02T08:34:20+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       },
-      "queued_at": "2026-11-28T18:46:45.130941+00:00",
-      "last_seen_at": "2026-11-28T18:46:51.870348+00:00",
+      "queued_at": "2026-12-02T08:34:47.104955+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.112251+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -210,7 +181,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di listing generica senza evento specifico, data e location non verificabili",
+      "review_reason": "Pagina di ricerca generica senza evento specifico, data e location non verificati",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-28T18:41:10.511259+00:00",
@@ -220,11 +191,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-28T18:43:33+00:00",
-        "pipeline_commit": "3794ef15aba75556cae372a131c88a409baec441"
+        "classified_at": "2026-12-02T08:31:42+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       },
       "queued_at": "2026-11-28T18:46:45.131160+00:00",
-      "last_seen_at": "2026-11-28T18:46:51.870841+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.109182+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -262,7 +233,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di aggregazione di eventi startup, nessun hackathon specifico con data e sede a Milano",
+      "review_reason": "Pagina di listing senza evento specifico, manca data e location concreta a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T19:00:18.007159+00:00",
@@ -272,11 +243,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-29T19:03:14+00:00",
-        "pipeline_commit": "31d9bcb28c90539dafef81ae2bf54d1c18608ad8"
+        "classified_at": "2026-12-02T08:32:07+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       },
       "queued_at": "2026-11-29T19:05:34.925393+00:00",
-      "last_seen_at": "2026-11-29T19:05:34.929556+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.110645+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -320,7 +291,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Elenco di hackathon senza evento specifico, data e location non confermati",
+      "review_reason": "Elenco di hackathon, non un evento concreto; mancano data e location specifica",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T18:59:59.768100+00:00",
@@ -330,11 +301,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-29T19:03:14+00:00",
-        "pipeline_commit": "31d9bcb28c90539dafef81ae2bf54d1c18608ad8"
+        "classified_at": "2026-12-02T08:31:42+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       },
       "queued_at": "2026-11-29T19:05:34.925366+00:00",
-      "last_seen_at": "2026-11-29T19:05:34.929400+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.110368+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -364,6 +335,35 @@
       },
       "queued_at": "2026-11-04T18:34:13.509547+00:00",
       "last_seen_at": "2026-11-04T18:34:13.512957+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "d8c0b734147a8d9c7cf53426d51f3668d22b214bf1cf575787d50757d8c08047",
+      "title": "Hacktoberfest Hack Day Milano x Coding Bunker",
+      "url": "https://events.mlh.com/events/14778-hacktoberfest-hack-day-milano-x-coding-bunker",
+      "source": "web_search",
+      "description": "Oct 17, 2026 · In 2026, Hacktoberfest events focus on the opportunity to learn, experiment, and build using open-source technologies and open-weight AI. The Coding Bunker Hack Day is part of the Hacktoberfest Hack Day format, an in-person event dedicated to building projects through a mini-hackathon approach.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Descrizione indica mini‑hackathon ma manca data evento confermata e location precisa a Milano",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-02T08:29:26.441194+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-02T08:31:42+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+      },
+      "queued_at": "2026-12-02T08:34:47.102263+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.109506+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -401,7 +401,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Menziona Milano ma senza data evento verificabile; non soddisfa criterio tempo",
+      "review_reason": "Evento menzionato senza data concreta né venue specifica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-28T18:41:07.298684+00:00",
@@ -411,11 +411,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-29T19:02:48+00:00",
-        "pipeline_commit": "31d9bcb28c90539dafef81ae2bf54d1c18608ad8"
+        "classified_at": "2026-12-02T08:31:42+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       },
       "queued_at": "2026-11-28T18:46:51.872190+00:00",
-      "last_seen_at": "2026-11-29T19:05:34.929083+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.109843+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -482,7 +482,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di listing generica senza data evento né location concreta a Milano",
+      "review_reason": "Pagina di aggregatore senza evento specifico, data e luogo non forniti",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T19:00:06.850468+00:00",
@@ -492,11 +492,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-29T19:03:14+00:00",
-        "pipeline_commit": "31d9bcb28c90539dafef81ae2bf54d1c18608ad8"
+        "classified_at": "2026-12-02T08:31:42+00:00",
+        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       },
       "queued_at": "2026-11-29T19:05:34.925347+00:00",
-      "last_seen_at": "2026-11-29T19:05:34.929244+00:00",
+      "last_seen_at": "2026-12-02T08:34:47.110130+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
