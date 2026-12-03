@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:34:47.148440",
+  "updated_at": "2026-12-03T13:11:48.007614",
   "count": 29,
   "candidates": [
     {
@@ -170,35 +170,6 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
-      "id": "09fb015e0a1ad8bfb80c14b0ef72f540e0b29efa7e92cefc5dcc24625eeaff5e",
-      "title": "Developer hackathons in Milan 2026 / 2027 - dev.events",
-      "url": "https://dev.events/hackathons/EU/IT/Milan",
-      "source": "web_search",
-      "description": "Developer hackathons in Milan 2026 / 2027 The Principal Dev – Masterclass for Tech Leads Certification masterclass for experienced software engineers.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.9,
-      "review_status": "needs_review",
-      "review_reason": "Pagina di ricerca generica senza evento specifico, data e location non verificati",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-11-28T18:41:10.511259+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-02T08:31:42+00:00",
-        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
-      },
-      "queued_at": "2026-11-28T18:46:45.131160+00:00",
-      "last_seen_at": "2026-12-02T08:34:47.109182+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
       "id": "a1e1fbecfd7827978cc4111dc73f0778d2eeed6877c955872469be24d382c83f",
       "title": "European Builders League: Milan Hackathon - Luma",
       "url": "https://luma.com/milan-ebl",
@@ -233,7 +204,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di listing senza evento specifico, manca data e location concreta a Milano",
+      "review_reason": "Elenco generico di eventi, nessun hackathon specifico con data e luogo a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T19:00:18.007159+00:00",
@@ -243,11 +214,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-02T08:32:07+00:00",
-        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+        "classified_at": "2026-12-03T13:09:46+00:00",
+        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
       },
       "queued_at": "2026-11-29T19:05:34.925393+00:00",
-      "last_seen_at": "2026-12-02T08:34:47.110645+00:00",
+      "last_seen_at": "2026-12-03T13:11:47.989570+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -280,6 +251,66 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
+      "id": "74a351b0f5436deb8fc66ed00f9d186330ef15a80816068aa8c5daef65733d14",
+      "title": "Hackathon a Milano 2026 - calendario | Eventitech",
+      "url": "https://eventitech.it/?city=Milano&type=hackathon",
+      "source": "web_search",
+      "description": "Nov 26, 2026 · Hackathon a Milano. 3 hackathon in programma a Milano · 55 gruppi · conferenze, meetup, workshop, hackathon.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Pagina di ricerca senza evento specifico, data e location non verificati",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-03T13:06:20.529473+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-03T13:09:20+00:00",
+        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
+      },
+      "queued_at": "2026-12-03T13:11:47.985186+00:00",
+      "last_seen_at": "2026-12-03T13:11:47.988542+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "a801490ebf7044c7bb4f63ce07c3cc60ae19d2e668f1f279d029ba7cc515328e",
+      "title": "Hackathon “Talenti STEM per l’Innovazione Sociale”. Deadline ...",
+      "url": "https://fondazionetriulza.org/hackathon-talenti-stem-per-linnovazione-sociale-deadline-19-ottobre/",
+      "source": "web_search",
+      "description": "Jul 30, 2026 · Il 29 ottobre 2026 torna “Talenti STEM per l’Innovazione Sociale”, l’Hackathon organizzato da Fondazione Triulza ETS, in collaborazione e con il supporto di Fondazione Cariplo, rivolto a studenti universitari e degli ITS.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Hackathon menzionato con data di deadline ma nessuna data evento confermata né location esplicita a Milano",
+      "reviewed_at": "",
+      "alternate_urls": [
+        "https://www.fondazionecariplo.it/hackathon-talenti-stem-per-linnovazione-sociale"
+      ],
+      "discovered_at": "2026-12-03T13:08:13.621974+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-03T13:09:20+00:00",
+        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
+      },
+      "queued_at": "2026-12-03T13:11:47.985468+00:00",
+      "last_seen_at": "2026-12-03T13:11:47.989013+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
       "id": "1eed076ec86f2c466e0cfd71db301558e1f9f760569cbd210de90102bc8383b3",
       "title": "Hackathons Italy 2026 / 2027 · Dates, Prizes & Cities · 8 ...",
       "url": "https://hackathonhub.eu/hackathons/italy",
@@ -291,7 +322,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Elenco di hackathon, non un evento concreto; mancano data e location specifica",
+      "review_reason": "Pagina di listing senza evento specifico, data e location non verificabili",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T18:59:59.768100+00:00",
@@ -301,11 +332,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-02T08:31:42+00:00",
-        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+        "classified_at": "2026-12-03T13:09:46+00:00",
+        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
       },
       "queued_at": "2026-11-29T19:05:34.925366+00:00",
-      "last_seen_at": "2026-12-02T08:34:47.110368+00:00",
+      "last_seen_at": "2026-12-03T13:11:47.989413+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -349,9 +380,11 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Descrizione indica mini‑hackathon ma manca data evento confermata e location precisa a Milano",
+      "review_reason": "Evento descrive hack day ma manca data evento concreta e location specifica a Milano",
       "reviewed_at": "",
-      "alternate_urls": [],
+      "alternate_urls": [
+        "https://www.mlh.com/events/hacktoberfest-hack-day-milano-x-coding-bunker/challenges/01a0d987-0c41-12ea-13ac-5b85755dc2f3"
+      ],
       "discovered_at": "2026-12-02T08:29:26.441194+00:00",
       "published_at": "",
       "date_source": "",
@@ -359,11 +392,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-02T08:31:42+00:00",
-        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+        "classified_at": "2026-12-03T13:09:20+00:00",
+        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
       },
       "queued_at": "2026-12-02T08:34:47.102263+00:00",
-      "last_seen_at": "2026-12-02T08:34:47.109506+00:00",
+      "last_seen_at": "2026-12-03T13:11:47.988832+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -401,7 +434,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Evento menzionato senza data concreta né venue specifica a Milano",
+      "review_reason": "Descrizione generica senza data evento né location specifica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-28T18:41:07.298684+00:00",
@@ -411,11 +444,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-02T08:31:42+00:00",
-        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+        "classified_at": "2026-12-03T13:09:20+00:00",
+        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
       },
       "queued_at": "2026-11-28T18:46:51.872190+00:00",
-      "last_seen_at": "2026-12-02T08:34:47.109843+00:00",
+      "last_seen_at": "2026-12-03T13:11:47.989233+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -584,35 +617,6 @@
       },
       "queued_at": "2026-11-29T19:05:34.925875+00:00",
       "last_seen_at": "2026-11-29T19:05:34.930742+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
-      "id": "1762eff26037402b47c17b7f95b8ad4df7de19a1df5adc956f0089153d634553",
-      "title": "build fridays Milan: work on your startup alongside others ...",
-      "url": "https://luma.com/4wg7r6iy",
-      "source": "web_search",
-      "description": "from the crew that did the biggest AI hackathon in Germany (https://luma.com/hl7wv7k3): build fridays is back in Milan. location — Bocconi, Sarfatti 25…",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.9,
-      "review_status": "needs_review",
-      "review_reason": "Location non specificata e data evento non verificata; non confermata presenza a Milano",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-11-21T17:54:10.921690+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-21T17:56:08+00:00",
-        "pipeline_commit": "23c80e60685c5c3b5cd16de0f187f8053fbbcf03"
-      },
-      "queued_at": "2026-11-21T17:57:46.870538+00:00",
-      "last_seen_at": "2026-11-21T17:57:46.879197+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
