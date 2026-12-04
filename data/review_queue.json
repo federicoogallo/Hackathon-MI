@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T13:11:48.007614",
-  "count": 29,
+  "updated_at": "2026-12-04T19:41:35.549515",
+  "count": 27,
   "candidates": [
     {
       "id": "745ddddb1048195549d07c2d4986df01f6d9da3155393cc2312286da995b46d0",
@@ -123,7 +123,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Menziona Milano ma non fornisce data evento concreta; data assente rende lo stato insufficiente",
+      "review_reason": "Hackathon indicato, titolo contiene Milano ma data evento non verificata",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-13T18:24:34.015451+00:00",
@@ -133,11 +133,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-29T19:02:48+00:00",
-        "pipeline_commit": "31d9bcb28c90539dafef81ae2bf54d1c18608ad8"
+        "classified_at": "2026-12-04T19:38:57+00:00",
+        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
       },
       "queued_at": "2026-11-13T18:29:03.731860+00:00",
-      "last_seen_at": "2026-11-29T19:05:34.928871+00:00",
+      "last_seen_at": "2026-12-04T19:41:35.516020+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -251,66 +251,6 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
-      "id": "74a351b0f5436deb8fc66ed00f9d186330ef15a80816068aa8c5daef65733d14",
-      "title": "Hackathon a Milano 2026 - calendario | Eventitech",
-      "url": "https://eventitech.it/?city=Milano&type=hackathon",
-      "source": "web_search",
-      "description": "Nov 26, 2026 · Hackathon a Milano. 3 hackathon in programma a Milano · 55 gruppi · conferenze, meetup, workshop, hackathon.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.9,
-      "review_status": "needs_review",
-      "review_reason": "Pagina di ricerca senza evento specifico, data e location non verificati",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-12-03T13:06:20.529473+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-03T13:09:20+00:00",
-        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
-      },
-      "queued_at": "2026-12-03T13:11:47.985186+00:00",
-      "last_seen_at": "2026-12-03T13:11:47.988542+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
-      "id": "a801490ebf7044c7bb4f63ce07c3cc60ae19d2e668f1f279d029ba7cc515328e",
-      "title": "Hackathon “Talenti STEM per l’Innovazione Sociale”. Deadline ...",
-      "url": "https://fondazionetriulza.org/hackathon-talenti-stem-per-linnovazione-sociale-deadline-19-ottobre/",
-      "source": "web_search",
-      "description": "Jul 30, 2026 · Il 29 ottobre 2026 torna “Talenti STEM per l’Innovazione Sociale”, l’Hackathon organizzato da Fondazione Triulza ETS, in collaborazione e con il supporto di Fondazione Cariplo, rivolto a studenti universitari e degli ITS.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.9,
-      "review_status": "needs_review",
-      "review_reason": "Hackathon menzionato con data di deadline ma nessuna data evento confermata né location esplicita a Milano",
-      "reviewed_at": "",
-      "alternate_urls": [
-        "https://www.fondazionecariplo.it/hackathon-talenti-stem-per-linnovazione-sociale"
-      ],
-      "discovered_at": "2026-12-03T13:08:13.621974+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-03T13:09:20+00:00",
-        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
-      },
-      "queued_at": "2026-12-03T13:11:47.985468+00:00",
-      "last_seen_at": "2026-12-03T13:11:47.989013+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
       "id": "1eed076ec86f2c466e0cfd71db301558e1f9f760569cbd210de90102bc8383b3",
       "title": "Hackathons Italy 2026 / 2027 · Dates, Prizes & Cities · 8 ...",
       "url": "https://hackathonhub.eu/hackathons/italy",
@@ -322,7 +262,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di listing senza evento specifico, data e location non verificabili",
+      "review_reason": "Listing page without specific event details, no date or confirmed Milan venue",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T18:59:59.768100+00:00",
@@ -332,11 +272,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-03T13:09:46+00:00",
-        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
+        "classified_at": "2026-12-04T19:39:23+00:00",
+        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
       },
       "queued_at": "2026-11-29T19:05:34.925366+00:00",
-      "last_seen_at": "2026-12-03T13:11:47.989413+00:00",
+      "last_seen_at": "2026-12-04T19:41:35.517272+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -434,7 +374,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Descrizione generica senza data evento né location specifica a Milano",
+      "review_reason": "Hackathon indicato, titolo contiene Milano ma data evento non fornita",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-28T18:41:07.298684+00:00",
@@ -444,11 +384,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-03T13:09:20+00:00",
-        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
+        "classified_at": "2026-12-04T19:38:57+00:00",
+        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
       },
       "queued_at": "2026-11-28T18:46:51.872190+00:00",
-      "last_seen_at": "2026-12-03T13:11:47.989233+00:00",
+      "last_seen_at": "2026-12-04T19:41:35.516351+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -463,7 +403,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "No concrete event date and location not specified as Milan",
+      "review_reason": "Hackathon indicato, titolo contiene Milano ma data evento assente",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-27T19:48:30.285869+00:00",
@@ -473,11 +413,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-27T19:50:58+00:00",
-        "pipeline_commit": "4ba80a1eaf761a9b9dfcfab11fa76d5b40011e90"
+        "classified_at": "2026-12-04T19:38:57+00:00",
+        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
       },
       "queued_at": "2026-11-27T19:53:33.390948+00:00",
-      "last_seen_at": "2026-11-27T19:53:33.396124+00:00",
+      "last_seen_at": "2026-12-04T19:41:35.516692+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -515,7 +455,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di aggregatore senza evento specifico, data e luogo non forniti",
+      "review_reason": "Evento futuro 2027 ma nessuna data precisa né conferma di sede fisica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T19:00:06.850468+00:00",
@@ -525,11 +465,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-02T08:31:42+00:00",
-        "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+        "classified_at": "2026-12-04T19:38:57+00:00",
+        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
       },
       "queued_at": "2026-11-29T19:05:34.925347+00:00",
-      "last_seen_at": "2026-12-02T08:34:47.110130+00:00",
+      "last_seen_at": "2026-12-04T19:41:35.516988+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -689,7 +629,7 @@
       "is_hackathon": false,
       "confidence": 0.85,
       "review_status": "needs_review",
-      "review_reason": "Titolo indica Milano ma manca data evento concreta e conferma della sede fisica",
+      "review_reason": "No concrete date or confirmed physical venue in Milan; format unclear and may be online",
       "reviewed_at": "",
       "alternate_urls": [
         "https://events.mlh.com/events/14778-hacktoberfest-hack-day-milano-x-coding-bunker",
@@ -700,13 +640,13 @@
       "date_source": "",
       "classification_status": "insufficient_evidence",
       "queued_at": "2026-10-12T20:12:33.936470+00:00",
-      "last_seen_at": "2026-11-03T18:20:31.457820+00:00",
+      "last_seen_at": "2026-12-04T19:41:35.518636+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval.",
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-03T18:20:05+00:00",
-        "pipeline_commit": "379dffbc5beeb0fc7a17570aaca3d36075d45d62"
+        "classified_at": "2026-12-04T19:41:08+00:00",
+        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
       }
     },
     {

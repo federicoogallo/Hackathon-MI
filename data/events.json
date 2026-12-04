@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-03T14:06:18.738363+01:00",
+  "last_check": "2026-12-04T20:35:58.679327+01:00",
   "events": [
     {
       "id": "b1c8fe45c68a238141e98960381714389d7bce90bde46dac3c7409fc5250e1e3",
@@ -26,25 +26,6 @@
         "classified_at": "2026-12-02T08:33:00+00:00",
         "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
       }
-    },
-    {
-      "id": "8017aeda8ac54b5ec0fc5a48d7bb365eb968e052c87d87b1d494db24aa74d6df",
-      "title": "NTT DATA IkigAIverse",
-      "url": "https://www.bo-om.it/nttdata_hackathon/",
-      "source": "web_search",
-      "description": "Hackathon esperienziale NTT DATA in collaborazione con BOOM: dati, Generative AI e team working. La pagina indica la tappa milanese per il 3 Dicembre 2026, con iscrizione entro il 25 Novembre 2026.",
-      "date_str": "2026-12-03",
-      "location": "Milano",
-      "organizer": "",
-      "is_hackathon": true,
-      "confidence": 0.95,
-      "review_status": "manual_approved",
-      "review_reason": "Data aggiornata da verifica manuale sulla pagina BOOM/NTT DATA: tappa Milano 3 Dicembre 2026.",
-      "reviewed_at": "2026-05-21T17:14:35.927845+02:00",
-      "alternate_urls": [
-        "https://www.bo-om.it/news-ed-eventi/bo-om-it-news-hackathon-ntt-data-ikigaiverse-roma"
-      ],
-      "discovered_at": "2026-05-17T11:59:51.240045"
     },
     {
       "id": "01fa23a083325581ad7eea3b593793f6090ef6075cd0f68a85e90c3ba4a83232",
