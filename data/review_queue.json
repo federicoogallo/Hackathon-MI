@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T19:41:35.549515",
-  "count": 27,
+  "updated_at": "2026-12-05T19:11:04.497902",
+  "count": 28,
   "candidates": [
     {
       "id": "745ddddb1048195549d07c2d4986df01f6d9da3155393cc2312286da995b46d0",
@@ -34,32 +34,32 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
-      "id": "98693d640be5ca66f131cbf4d6421654f4235d9b34a1f1e26029979fd61a3adc",
-      "title": "#bainsa #hackathon #ai #neuroscience #bocconi #milan - LinkedIn",
-      "url": "https://www.linkedin.com/posts/bainsa-bocconi_bainsa-hackathon-ai-activity-7508114542720229376-HkKQ",
+      "id": "09fb015e0a1ad8bfb80c14b0ef72f540e0b29efa7e92cefc5dcc24625eeaff5e",
+      "title": "Developer hackathons in Milan 2026 / 2027 - dev.events",
+      "url": "https://dev.events/hackathons/EU/IT/Milan",
       "source": "web_search",
-      "description": "Whether you're looking to build, learn, or connect with people pushing the field forward, this is a room you will want to be in. Applications close on 23 September at 23:59 - don't miss your chance...",
+      "description": "Developer hackathons in Milan 2026 / 2027 The Principal Dev – Masterclass for Tech Leads Certification masterclass for experienced software engineers.",
       "date_str": "",
       "location": "",
       "organizer": "",
       "is_hackathon": false,
       "confidence": 0.95,
       "review_status": "needs_review",
-      "review_reason": "Post LinkedIn senza data né location esplicita a Milano, formato non chiaro",
+      "review_reason": "Listing page without a concrete hackathon, no date or venue provided",
       "reviewed_at": "",
       "alternate_urls": [],
-      "discovered_at": "2026-11-01T17:01:30.435046+00:00",
+      "discovered_at": "2026-12-05T19:06:06.819796+00:00",
       "published_at": "",
       "date_source": "",
       "classification_status": "insufficient_evidence",
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-11-27T19:53:09+00:00",
-        "pipeline_commit": "4ba80a1eaf761a9b9dfcfab11fa76d5b40011e90"
+        "classified_at": "2026-12-05T19:08:15+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
       },
-      "queued_at": "2026-11-01T17:04:53.650780+00:00",
-      "last_seen_at": "2026-11-27T19:53:33.398253+00:00",
+      "queued_at": "2026-12-05T19:11:04.458480+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.464735+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -112,6 +112,35 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
+      "id": "98693d640be5ca66f131cbf4d6421654f4235d9b34a1f1e26029979fd61a3adc",
+      "title": "#bainsa #hackathon #ai #neuroscience #bocconi #milan - LinkedIn",
+      "url": "https://www.linkedin.com/posts/bainsa-bocconi_bainsa-hackathon-ai-activity-7508114542720229376-HkKQ",
+      "source": "web_search",
+      "description": "Whether you're looking to build, learn, or connect with people pushing the field forward, this is a room you will want to be in. Applications close on 23 September at 23:59 - don't miss your chance...",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.92,
+      "review_status": "needs_review",
+      "review_reason": "Post LinkedIn annuncia un hackathon ma manca data evento e conferma della sede a Milano",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-11-01T17:01:30.435046+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-05T19:10:37+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
+      },
+      "queued_at": "2026-11-01T17:04:53.650780+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.468082+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
       "id": "bb15fd2f28abda41c75efcd038d0c1e516a4300bb938d39ef8ad33aa5edb5779",
       "title": "BAINSA Accessibility Hackathon · Milan 2026 | Hackathon Hub",
       "url": "https://hackathonhub.eu/events/bainsa-accessibility-hackathon-milan-2026-2",
@@ -123,7 +152,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Hackathon indicato, titolo contiene Milano ma data evento non verificata",
+      "review_reason": "Manca data evento verificabile e location specifica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-13T18:24:34.015451+00:00",
@@ -133,11 +162,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-04T19:38:57+00:00",
-        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
+        "classified_at": "2026-12-05T19:09:17+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
       },
       "queued_at": "2026-11-13T18:29:03.731860+00:00",
-      "last_seen_at": "2026-12-04T19:41:35.516020+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.465972+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -262,7 +291,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Listing page without specific event details, no date or confirmed Milan venue",
+      "review_reason": "Pagina di listing, nessuna data evento né location specifica",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T18:59:59.768100+00:00",
@@ -272,11 +301,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-04T19:39:23+00:00",
-        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
+        "classified_at": "2026-12-05T19:09:17+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
       },
       "queued_at": "2026-11-29T19:05:34.925366+00:00",
-      "last_seen_at": "2026-12-04T19:41:35.517272+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.467163+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -306,37 +335,6 @@
       },
       "queued_at": "2026-11-04T18:34:13.509547+00:00",
       "last_seen_at": "2026-11-04T18:34:13.512957+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
-      "id": "d8c0b734147a8d9c7cf53426d51f3668d22b214bf1cf575787d50757d8c08047",
-      "title": "Hacktoberfest Hack Day Milano x Coding Bunker",
-      "url": "https://events.mlh.com/events/14778-hacktoberfest-hack-day-milano-x-coding-bunker",
-      "source": "web_search",
-      "description": "Oct 17, 2026 · In 2026, Hacktoberfest events focus on the opportunity to learn, experiment, and build using open-source technologies and open-weight AI. The Coding Bunker Hack Day is part of the Hacktoberfest Hack Day format, an in-person event dedicated to building projects through a mini-hackathon approach.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.9,
-      "review_status": "needs_review",
-      "review_reason": "Evento descrive hack day ma manca data evento concreta e location specifica a Milano",
-      "reviewed_at": "",
-      "alternate_urls": [
-        "https://www.mlh.com/events/hacktoberfest-hack-day-milano-x-coding-bunker/challenges/01a0d987-0c41-12ea-13ac-5b85755dc2f3"
-      ],
-      "discovered_at": "2026-12-02T08:29:26.441194+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-03T13:09:20+00:00",
-        "pipeline_commit": "23f835ea8524af02b068bfcdb0586388a85891f4"
-      },
-      "queued_at": "2026-12-02T08:34:47.102263+00:00",
-      "last_seen_at": "2026-12-03T13:11:47.988832+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -374,7 +372,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Hackathon indicato, titolo contiene Milano ma data evento non fornita",
+      "review_reason": "Manca data evento verificabile e location specifica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-28T18:41:07.298684+00:00",
@@ -384,11 +382,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-04T19:38:57+00:00",
-        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
+        "classified_at": "2026-12-05T19:09:17+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
       },
       "queued_at": "2026-11-28T18:46:51.872190+00:00",
-      "last_seen_at": "2026-12-04T19:41:35.516351+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.466268+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -403,7 +401,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Hackathon indicato, titolo contiene Milano ma data evento assente",
+      "review_reason": "Manca data evento verificabile e location specifica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-27T19:48:30.285869+00:00",
@@ -413,11 +411,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-04T19:38:57+00:00",
-        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
+        "classified_at": "2026-12-05T19:09:17+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
       },
       "queued_at": "2026-11-27T19:53:33.390948+00:00",
-      "last_seen_at": "2026-12-04T19:41:35.516692+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.466576+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -448,14 +446,14 @@
       "title": "Sphere Milan 2027 - Hackathon Hub",
       "url": "https://hackathonhub.eu/events/sphere-milan-2027-milan-2027",
       "source": "web_search",
-      "description": "Discover Europe's leading hackathon platform and community. Explore 300+ upcoming hackathons, tech competitions and student challenges and connect with builders across 30+ countries.",
+      "description": "During this one-day hackathon, teams leverage artificial intelligence to solve real-world marketing challenges presented by partner companies. The competition focuses on search engine optimization (SEO) and generative engine optimization (GEO) for AI assistants.",
       "date_str": "",
       "location": "",
       "organizer": "",
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Evento futuro 2027 ma nessuna data precisa né conferma di sede fisica a Milano",
+      "review_reason": "Manca data evento verificabile e location specifica a Milano",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T19:00:06.850468+00:00",
@@ -465,11 +463,40 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-04T19:38:57+00:00",
-        "pipeline_commit": "648462b5ec7b8d35cfd6ca5e0c0864011458d678"
+        "classified_at": "2026-12-05T19:09:17+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
       },
       "queued_at": "2026-11-29T19:05:34.925347+00:00",
-      "last_seen_at": "2026-12-04T19:41:35.516988+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.466892+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "2474ba1422c1a5505f418371484cd56549dd23a24d517f60df48756490f1b378",
+      "title": "Sphere Milan 2027 | Maptheory Hackathons",
+      "url": "https://hack.maptheory.org/hackathons/3a7c3563-cd04-5096-8b5b-c030d30155f6",
+      "source": "web_search",
+      "description": "During this one-day hackathon, teams leverage artificial intelligence to solve real-world marketing challenges presented by partner companies. The competition focuses on search engine optimization (SEO) and generative engine optimization (GEO) for AI assistants.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Title suggests Milan and future 2027, but no explicit date or confirmed physical venue provided",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-05T19:06:06.819777+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-05T19:08:51+00:00",
+        "pipeline_commit": "f0e3626e852a0798550f0b49aa60f9670c428113"
+      },
+      "queued_at": "2026-12-05T19:11:04.459181+00:00",
+      "last_seen_at": "2026-12-05T19:11:04.465679+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
