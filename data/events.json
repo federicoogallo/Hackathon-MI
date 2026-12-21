@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-10T02:17:00.101970+01:00",
+  "last_check": "2026-12-21T21:03:40.831260+01:00",
   "events": [
     {
       "id": "b1c8fe45c68a238141e98960381714389d7bce90bde46dac3c7409fc5250e1e3",
@@ -15,7 +15,9 @@
       "review_status": "ai_verified",
       "review_reason": "Hackathon con data futura (15 gennaio 2027), location esplicita a Milano (Palazzo Bovara), formato di building onsite",
       "reviewed_at": "",
-      "alternate_urls": [],
+      "alternate_urls": [
+        "https://lu.ma/z545paaq"
+      ],
       "discovered_at": "2026-12-02T08:29:07.890567+00:00",
       "published_at": "",
       "date_source": "event_jsonld",
