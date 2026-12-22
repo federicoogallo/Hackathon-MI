@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-21T21:03:40.831260+01:00",
+  "last_check": "2026-12-22T18:50:45.735569+01:00",
   "events": [
     {
       "id": "b1c8fe45c68a238141e98960381714389d7bce90bde46dac3c7409fc5250e1e3",
@@ -55,6 +55,32 @@
         "prompt_version": "b59b713f075f",
         "classified_at": "2026-11-12T18:44:23+00:00",
         "pipeline_commit": "57e8911d0607445d0e51e6543cff5f96489243a5"
+      }
+    },
+    {
+      "id": "93ce84c55f271febc84a8762b09b66b1384fea0300ecec972c0f534a7a7f9b47",
+      "title": "Ultimi giorni per candidarsi all'hackathon Sphere Milano 2027",
+      "url": "https://www.unimib.it/news/ultimi-giorni-candidarsi-allhackathon-sphere-milano-2027",
+      "source": "web_search",
+      "description": "4 days ago · L'evento si terrà venerdì 15 gennaio 2027 a Milano, a Palazzo Bovara (corso Venezia 51): i partecipanti lavoreranno in team su una sfida reale portata da un’azienda, affiancato da mentor e da un referente aziendale. In serata, i progetti saranno presentati a una giuria di founder e corporate leader.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": true,
+      "confidence": 0.97,
+      "review_status": "ai_verified",
+      "review_reason": "Hackathon con data futura 15 gennaio 2027, location specifica a Milano, formato di building in team",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:50:55.118596+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "confirmed",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:55:58+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
       }
     }
   ]

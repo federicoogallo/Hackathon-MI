@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T20:08:54.931220",
-  "count": 23,
+  "updated_at": "2026-12-22T17:55:58.935474",
+  "count": 29,
   "candidates": [
     {
       "id": "745ddddb1048195549d07c2d4986df01f6d9da3155393cc2312286da995b46d0",
@@ -57,6 +57,35 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
+      "id": "4fab012f2cab51bcfb855c7a39ff0be3a711fea279cdc1837cddaf2ecf36b1b0",
+      "title": "AMD Developer Hackathon: ACT III — Milan - Luma",
+      "url": "https://luma.com/AMDHackathon-Milan",
+      "source": "web_search",
+      "description": "Oct 17, 2026 · This hackathon brings together developers, founders, engineers, students, and AI builders to create high-performance applications and agents using AMD GPUs in the cloud.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Nessuna data evento né conferma di sede fisica a Milano; descrizione è generica",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:51:42.077974+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:55:08+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.910831+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.915617+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
       "id": "bb15fd2f28abda41c75efcd038d0c1e516a4300bb938d39ef8ad33aa5edb5779",
       "title": "BAINSA Accessibility Hackathon · Milan 2026 | Hackathon Hub",
       "url": "https://hackathonhub.eu/events/bainsa-accessibility-hackathon-milan-2026-2",
@@ -68,7 +97,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Manca data evento verificabile e location specifica a Milano",
+      "review_reason": "Mentions Milan but lacks concrete event date and specific venue details.",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-13T18:24:34.015451+00:00",
@@ -78,11 +107,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-21T20:07:03+00:00",
-        "pipeline_commit": "8d35e3852a475a1f000e5f0fe2c852da795e5719"
+        "classified_at": "2026-12-22T17:54:07+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
       },
       "queued_at": "2026-11-13T18:29:03.731860+00:00",
-      "last_seen_at": "2026-12-21T20:08:54.913277+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.914525+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -97,7 +126,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Manca data evento verificabile e location non specificata; non è chiaro se sia un hackathon fisico a Milano",
+      "review_reason": "Manca data evento futura e conferma di sede fisica a Milano; descrizione vaga di competizione.",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-12-21T20:05:22.990327+00:00",
@@ -107,40 +136,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-21T20:06:08+00:00",
-        "pipeline_commit": "8d35e3852a475a1f000e5f0fe2c852da795e5719"
+        "classified_at": "2026-12-22T17:53:15+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
       },
       "queued_at": "2026-12-21T20:08:54.908986+00:00",
-      "last_seen_at": "2026-12-21T20:08:54.912177+00:00",
-      "review_note": "Evidence needs review: verify date, venue and event format before approval."
-    },
-    {
-      "id": "09fb015e0a1ad8bfb80c14b0ef72f540e0b29efa7e92cefc5dcc24625eeaff5e",
-      "title": "Developer hackathons in Milan 2026 / 2027 - dev.events",
-      "url": "https://dev.events/hackathons/EU/IT/Milan",
-      "source": "web_search",
-      "description": "Nov 24, 2026 · Certification masterclass for experienced software engineers. Codegeist 2026: Build with context. Ship with confidence.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": false,
-      "confidence": 0.9,
-      "review_status": "needs_review",
-      "review_reason": "Lista di hackathon generica, senza evento specifico, data o location confermata a Milano",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-12-21T20:03:55.105651+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "insufficient_evidence",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-21T20:06:17+00:00",
-        "pipeline_commit": "8d35e3852a475a1f000e5f0fe2c852da795e5719"
-      },
-      "queued_at": "2026-12-21T20:08:54.909156+00:00",
-      "last_seen_at": "2026-12-21T20:08:54.912523+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.913343+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -202,6 +202,35 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
+      "id": "74a351b0f5436deb8fc66ed00f9d186330ef15a80816068aa8c5daef65733d14",
+      "title": "Hackathon a Milano 2026 - calendario - Eventitech",
+      "url": "https://eventitech.it/?city=Milano&type=hackathon",
+      "source": "web_search",
+      "description": "Nov 26, 2026 · Come l’Intelligenza Artificiale sta cambiando la città.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Pagina di ricerca/listing, location non confermata, data evento non specificata",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:51:17.108313+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:53:41+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.909803+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.913962+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
       "id": "1eed076ec86f2c466e0cfd71db301558e1f9f760569cbd210de90102bc8383b3",
       "title": "Hackathons Italy 2026 / 2027 · Dates, Prizes & Cities · 7 ...",
       "url": "https://hackathonhub.eu/hackathons/italy",
@@ -213,7 +242,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Pagina di listing generica, senza data evento né location specifica",
+      "review_reason": "Listing page without specific event details, no concrete date or confirmed Milan venue",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-29T18:59:59.768100+00:00",
@@ -223,11 +252,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-21T20:07:03+00:00",
-        "pipeline_commit": "8d35e3852a475a1f000e5f0fe2c852da795e5719"
+        "classified_at": "2026-12-22T17:54:33+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
       },
       "queued_at": "2026-11-29T19:05:34.925366+00:00",
-      "last_seen_at": "2026-12-21T20:08:54.913713+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.914997+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -300,7 +329,7 @@
       "is_hackathon": false,
       "confidence": 0.9,
       "review_status": "needs_review",
-      "review_reason": "Manca data evento verificabile e location specifica a Milano",
+      "review_reason": "Mentions Milan but no explicit future date or physical venue.",
       "reviewed_at": "",
       "alternate_urls": [],
       "discovered_at": "2026-11-28T18:41:07.298684+00:00",
@@ -310,11 +339,11 @@
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-21T20:07:03+00:00",
-        "pipeline_commit": "8d35e3852a475a1f000e5f0fe2c852da795e5719"
+        "classified_at": "2026-12-22T17:54:07+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
       },
       "queued_at": "2026-11-28T18:46:51.872190+00:00",
-      "last_seen_at": "2026-12-21T20:08:54.913422+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.914678+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -344,6 +373,35 @@
       },
       "queued_at": "2026-11-27T19:53:33.390948+00:00",
       "last_seen_at": "2026-12-05T19:11:04.466576+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "6324b06085fd1e85393b7d650ccf23a78208256cc44bc75277cc16998c559ea8",
+      "title": "Social Innovation Campus 2027 - Hackathon Hub",
+      "url": "https://hackathonhub.eu/events/social-innovation-campus-2027-milano-2027",
+      "source": "web_search",
+      "description": "The Social Innovation Campus 2027 is an event focusing on social innovation, involving younger generations, especially high school and ITS students. It offers hackathons, experimental workshops, and thematic labs to experience and co-design social innovation.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Event year 2027 mentioned but no precise date or confirmed Milan venue; insufficient evidence.",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:50:55.118551+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:54:07+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.910308+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.914831+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -434,6 +492,35 @@
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
+      "id": "b63433827e8438648d5023109d584117dcf0aaea08fe321c3986bc48cb26b076",
+      "title": "Tech Events in Milan · Luma",
+      "url": "https://luma.com/discover/milan/tech",
+      "source": "web_search",
+      "description": "3 days ago · Join a hackathon, jam on product design, and meet fellow tinkerers in the industry of tomorrow.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Manca data evento concreta e location non specificata",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:51:42.078030+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:55:17+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.910906+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.915834+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
       "id": "7e9d3c76dc589992cb97c87328f3d867012ea4e4b6ae707637da52fb6aaf1b7b",
       "title": "Tech hackathons in Milan 2026 / 2027 - dev.events",
       "url": "https://dev.events/hackathons/EU/IT/Milan/tech",
@@ -489,6 +576,64 @@
       },
       "queued_at": "2026-11-29T19:05:34.925875+00:00",
       "last_seen_at": "2026-11-29T19:05:34.930742+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "00e966fb02d4506a299ac6fd430d4918f763cdc31146e89aad9c1c821dcacf55",
+      "title": "Un Hackathon europeo per riattivare le comunità partendo ...",
+      "url": "https://fondazionetriulza.org/un-hackathon-europeo-per-riattivare-le-comunita-partendo-dalle-idee-dei-giovani/",
+      "source": "web_search",
+      "description": "Ottobre 28, 2026\nUn Hackathon europeo per riattivare le comunità partendo dalle idee dei giovani\nPrende il via in Italia “European Social Hackathon for Communities . Connessioni & Idee dai Giovani per l’Animazione e la Coesione Territoriale” , promosso da Fondazione Triulza ETS con il supporto di Microsoft Italia , che ha l’obiettivo di coinvolgere e attivare giovani dai 18 ai 35 anni nel proporre idee e soluzioni – creative e/o tecnologiche – utili a rafforzare l’inclusione, lo sviluppo e la coesione territoriale, creando nuove connessioni tra quartieri e città . L’iniziativa coinvolgerà 9 paesi europei e nasce dal progetto pilota ideato da Fondazione Triulza ETS (Italia) e FactoriaF5 (Spagna).\nIl percorso prevede una semifinale di due giorni a Milano (il 26 in MIND e il 27 novembre nella sede di Microsoft) in cui i giovani potranno confrontarsi con esperti di aziende tecnologiche, operatori del Terzo Settore e della Pubblica Amministrazione, sperimentando concretamente cosa significa co-progettare insieme ad altri coetanei per elaborare proposte e soluzioni su temi d’interesse per la realizzazione delle persone e per la coesione territoriale.\nLa partecipazione e i lavori svolti durante la finale ad aprile 2027 prevederanno interventi in lingua inglese.\nPer il team vincitore nella semifinale di Milano l’esperienza proseguirà partecipando gratuitamente alla finale che si svolgerà ad Amsterdam dal 19 al 21 aprile 2027.\nOct 28, 2026 · Un Hackathon europeo per riattivare le comunità partendo dalle idee dei giovani Il 26 e 27 novembre in MIND Milano Innovation District e nella sede milanese di Microsoft Italia.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Evento europeo, location non specificata a Milano, data evento incerta e non confermata",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:52:14.572573+00:00",
+      "published_at": "2026-10-28T09:28:12+00:00",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:53:41+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.909840+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.914234+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "1762eff26037402b47c17b7f95b8ad4df7de19a1df5adc956f0089153d634553",
+      "title": "build fridays Milan: work on your startup alongside others ...",
+      "url": "https://luma.com/4wg7r6iy",
+      "source": "web_search",
+      "description": "Nov 20, 2026 · from the crew that did the biggest AI hackathon in Germany (https://luma.com/hl7wv7k3): build fridays is back in Milan. location — Bocconi, Sarfatti 25…",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.9,
+      "review_status": "needs_review",
+      "review_reason": "Manca data evento verificabile; descrizione indica solo data di pubblicazione e location non confermata esplicitamente a Milano",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:52:32.767357+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:55:08+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.910792+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.915430+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
@@ -634,6 +779,35 @@
       },
       "queued_at": "2026-11-17T19:44:34.392995+00:00",
       "last_seen_at": "2026-11-17T19:44:41.973072+00:00",
+      "review_note": "Evidence needs review: verify date, venue and event format before approval."
+    },
+    {
+      "id": "0ea869742c8f786b6bb0f8a2b02d101551eee16657759ced7d51ec82ce2cea90",
+      "title": "Studenti atenei lombardi a finale hackathon con progetto ...",
+      "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/22/studenti-atenei-lombardi-a-finale-hackathon-con-progetto-contro-diseguaglianze-giovani_78d63638-2d8b-4123-a3cd-10fc5819b030.html",
+      "source": "web_search",
+      "description": "17 hours ago · Sono questi gli obiettivi della sfida posta a 15 team di giovani partecipanti alla semifinale di Milano della seconda edizione dell'European Social Hackathon for Communities, un'iniziativa ...",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": false,
+      "confidence": 0.85,
+      "review_status": "needs_review",
+      "review_reason": "Evento a Milano ma manca data futura verificabile",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-22T17:52:39.657357+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "insufficient_evidence",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-22T17:55:29+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      },
+      "queued_at": "2026-12-22T17:55:58.911080+00:00",
+      "last_seen_at": "2026-12-22T17:55:58.916136+00:00",
       "review_note": "Evidence needs review: verify date, venue and event format before approval."
     },
     {
