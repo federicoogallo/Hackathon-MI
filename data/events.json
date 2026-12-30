@@ -134,6 +134,32 @@
         "classified_at": "2026-12-29T18:34:42+00:00",
         "pipeline_commit": "40b13bbcc60394d95529bacdc612fc927a7f59e0"
       }
+    },
+    {
+      "id": "1d49f8f445eb5f0557bf126b6394837d95bff8fa5eabc8cc866c03b1c054f42a",
+      "title": "Draki Pink Hackathon lV",
+      "url": "https://luma.com/4pbizisk",
+      "source": "luma",
+      "description": "Draki Pink Hackathon\nMarch 6, 2027 · Milano",
+      "date_str": "2027-03-06T10:00:00.000+01:00 — 2027-03-06T18:00:00.000+01:00",
+      "location": "Milan, Lombardy, IT",
+      "organizer": "Draki",
+      "is_hackathon": true,
+      "confidence": 0.98,
+      "review_status": "ai_verified",
+      "review_reason": "Hackathon specific, future date 6 March 2027, physical location Milan",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-30T12:13:58.051480+00:00",
+      "published_at": "",
+      "date_source": "event_jsonld",
+      "classification_status": "confirmed",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-30T12:13:58+00:00",
+        "pipeline_commit": "55144c9742957f1925a1fb61e8220a86642c280f"
+      }
     }
   ]
 }

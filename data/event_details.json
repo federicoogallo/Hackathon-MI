@@ -240,5 +240,47 @@
       "addressLocality": "Milano",
       "addressCountry": "IT"
     }
+  },
+  {
+    "id": "1d49f8f445eb5f0557bf126b6394837d95bff8fa5eabc8cc866c03b1c054f42a",
+    "slug": "draki-pink-hackathon-milano-2027",
+    "title": "Draki Pink Hackathon",
+    "url": "https://luma.com/4pbizisk",
+    "sourceLabel": "Draki su Luma",
+    "checkedAt": "2026-12-30",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "location": "Milano",
+    "organizer": "Draki",
+    "facts": [
+      {
+        "label": "Sfida",
+        "value": "Creare un’app mobile interamente rosa che risolva un problema concreto",
+        "sourceUrl": "https://luma.com/4pbizisk"
+      },
+      {
+        "label": "Iscrizione",
+        "value": "Invia la richiesta su Luma e attendi l’approvazione dell’organizzatore",
+        "sourceUrl": "https://luma.com/4pbizisk"
+      },
+      {
+        "label": "Orari",
+        "value": "Accoglienza alle 10:00, apertura dei lavori alle 10:30 e chiusura alle 18:00",
+        "sourceUrl": "https://luma.com/4pbizisk"
+      },
+      {
+        "label": "Consegna",
+        "value": "Invia il progetto entro le 16:00. Le presentazioni finali e le premiazioni iniziano alle 17:15",
+        "sourceUrl": "https://luma.com/4pbizisk"
+      },
+      {
+        "label": "Cosa portare",
+        "value": "Il tuo computer portatile",
+        "sourceUrl": "https://luma.com/4pbizisk"
+      }
+    ],
+    "missing": [
+      "Indirizzo della sede"
+    ]
   }
 ]
