@@ -34,6 +34,19 @@ def test_current_university_record_markup(domain, html, date, published):
     assert event.location == ''
 
 
+def test_iulm_empty_calendar_is_not_a_broken_parser():
+    collector = UniversitiesCollector()
+    empty = """<section class="calendario-eventi"><div class="container-eventiateneo">
+        <p>Nessun evento in programma questa settimana</p></div></section>"""
+    with track_collector() as health:
+        assert collector._extract_events(empty, 'https://www.iulm.it/', 'iulm.it', 'IULM', set()) == []
+    assert not health.issues
+    with track_collector() as health:
+        template = '<p id="search-no-message">Nessun risultato trovato.</p>'
+        assert collector._extract_events(template, 'https://www.iulm.it/', 'iulm.it', 'IULM', set()) == []
+    assert health.issues[0]['kind'] == 'parse_error'
+
+
 def test_university_rejects_foreign_links_and_unknown_markup():
     collector = UniversitiesCollector()
     with track_collector() as health:
@@ -91,6 +104,22 @@ def test_municipal_news_excludes_service_links_and_preserves_publication_date():
     assert events[0].published_at == '2026-10-13'
     assert events[0].date_str == ''
     assert events[0].location == ''
+
+
+def test_chamber_menu_entries_are_not_events_or_invalid_link_alerts():
+    from collectors.camera_commercio import CameraCommercioCollector
+    html = """
+        <div class="item"><a href="/info">Contatti</a></div>
+        <main>
+          <nav><div class="nav-item"><a href="javascript:void(0)">Servizi</a></div></nav>
+          <div class="card"><a href="/-/aurora">Aurora Hackathon</a></div>
+          <div class="card"><a href="/-/aurora">Aurora Hackathon</a></div>
+          <div class="item"><a href="#more">Mostra altri eventi</a></div>
+        </main>"""
+    with track_collector() as health:
+        [event] = CameraCommercioCollector()._parse_html(html, 'https://www.milomb.camcom.it/eventi', set())
+    assert event.url == "https://www.milomb.camcom.it/-/aurora"
+    assert not health.issues
 
 
 def test_repeated_civic_listings_do_not_look_like_parser_failures():

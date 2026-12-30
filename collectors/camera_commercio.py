@@ -7,10 +7,10 @@ URL: https://www.milomb.camcom.it
 """
 
 import logging
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-import config
 from models import BaseCollector, HackathonEvent
 from utils.collector_health import record_issue
 from utils.http import safe_get
@@ -56,6 +56,12 @@ class CameraCommercioCollector(BaseCollector):
             record_issue("blocked", "public catalogue requires browser verification", base_url)
             return []
 
+        # Liferay menu items share the catalogue's "item" classes, including
+        # JavaScript navigation repeated on both the events and grants pages.
+        soup = soup.find("main") or soup
+        for nav in soup.select("nav, [role=navigation]"):
+            nav.decompose()
+
         cards = soup.find_all("article")
         if not cards:
             cards = soup.find_all("div", class_=lambda c: c and ("event" in str(c).lower() or "item" in str(c).lower() or "card" in str(c).lower() or "news" in str(c).lower()))
@@ -67,15 +73,15 @@ class CameraCommercioCollector(BaseCollector):
             if not link:
                 continue
 
-            url = link.get("href", "").strip()
+            href = link.get("href", "").strip()
+            if not href or href.startswith("#"):
+                continue
+            url = urljoin(base_url, href)
             title_el = card.find(["h2", "h3", "h4"])
             title = title_el.get_text(strip=True) if title_el else link.get_text(strip=True)
 
-            if not url or not title or len(title) < 5 or url in seen_urls:
+            if not title or len(title) < 5 or url in seen_urls:
                 continue
-            if not url.startswith("http"):
-                from urllib.parse import urljoin
-                url = urljoin(base_url, url)
             seen_urls.add(url)
 
             date_el = card.find(["time"]) or card.find(class_=lambda c: c and "date" in str(c).lower())

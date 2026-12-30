@@ -312,6 +312,13 @@ class UniversitiesCollector(BaseCollector):
         }
         cards = soup.select(selectors[domain])
         if not cards:
+            if domain == "iulm.it":
+                # The generic search-empty message is also in the page template.
+                calendar = soup.select_one(".calendario-eventi .container-eventiateneo")
+                if calendar and "nessun evento in programma questa settimana" in (
+                    " ".join(calendar.stripped_strings).casefold()
+                ):
+                    return []
             record_issue("parse_error", f"Unrecognized event listing: {domain}", base_url)
             return []
         events: list[HackathonEvent] = []
