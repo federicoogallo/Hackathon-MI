@@ -206,6 +206,13 @@ def _urls(event: EventLike) -> set[str]:
             if isinstance(url, str) and url.strip()}
 
 
+def _similar_in_both_directions(left: str, right: str) -> bool:
+    # SequenceMatcher can cross the threshold in only one order. A merge must
+    # reach the same decision as the initial lookup, even with reversed inputs.
+    return all(SequenceMatcher(None, a, b).ratio() >= config.FUZZY_DEDUP_THRESHOLD
+               for a, b in ((left, right), (right, left)))
+
+
 def same_event(left: EventLike, right: EventLike) -> bool:
     """Match event identity, rejecting incompatible dates/editions even on one URL."""
     if not editions_compatible(left, right):
@@ -220,14 +227,12 @@ def same_event(left: EventLike, right: EventLike) -> bool:
     common = left_core & right_core
     if not common:
         return False
-    ratio = SequenceMatcher(None, _normalize_title(left_title), _normalize_title(right_title)).ratio()
     # Generic prefixes must not dominate the fuzzy score (e.g. "Hackathon ...").
-    core_ratio = SequenceMatcher(None, " ".join(_identity_words(left_title)),
-                                " ".join(_identity_words(right_title))).ratio()
     shared_identity = len(common) / min(len(left_core), len(right_core))
-    if (ratio >= config.FUZZY_DEDUP_THRESHOLD
-            and core_ratio >= config.FUZZY_DEDUP_THRESHOLD
-            and shared_identity >= config.FUZZY_DEDUP_THRESHOLD):
+    if (shared_identity >= config.FUZZY_DEDUP_THRESHOLD
+            and _similar_in_both_directions(_normalize_title(left_title), _normalize_title(right_title))
+            and _similar_in_both_directions(" ".join(_identity_words(left_title)),
+                                            " ".join(_identity_words(right_title)))):
         return True
     left_date, right_date = _event_date(left), _event_date(right)
     if not left_date or left_date != right_date:

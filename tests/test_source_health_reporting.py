@@ -23,6 +23,34 @@ def test_empty_search_is_distinct_from_transport_failure(error, expected):
     assert health.outcome(0) == expected
 
 
+def test_search_skips_bad_links_before_enrichment_and_deduplication():
+    seen = set()
+    with patch("ddgs.DDGS") as client, track_collector() as health:
+        client.return_value.text.return_value = [
+            {"title": "Opaque", "href": "/go/v1/temporary-token"},
+            {"title": "Redirect", "href": "https://search.brave.com/go/v1/temporary-token"},
+            {"title": "Broken host", "href": "https://[broken"},
+            {"title": "Wrong type", "href": 42},
+            None,
+            {"title": " ", "href": "https://luma.com/abc"},
+            {"title": " Official ", "href": " //luma.com/abc ", "body": None},
+            {"title": "Duplicate", "href": "https://luma.com/abc"},
+        ]
+        [result] = WebSearchCollector()._search("hackathon Milano", seen)
+    assert seen == {result.url} == {"https://luma.com/abc"}
+    assert result.title == "Official" and result.description == ""
+    assert health.outcome(1) == "degraded"
+    assert health.issues == [{"kind": "invalid_url", "detail": "Skipped 5 invalid search links", "endpoint": ""}]
+
+
+def test_summary_identifies_sources_with_discarded_links_without_exposing_urls():
+    runs = [dict(name="web_search", status="degraded",
+                 issues=[{"kind": "invalid_url", "detail": "/go/v1/temporary-token"}] * 2)]
+    text = _format_run_summary(0, 3, 10, [], [], collector_runs=runs, scan_status="degraded")
+    assert text.count("Link non validi esclusi da web_search") == 1
+    assert "temporary-token" not in text and "Scansione non completata" not in text
+
+
 @pytest.mark.parametrize("empty_result", [[], DDGSException("No results found.")])
 def test_successful_search_followed_by_error_is_partial(empty_result):
     with patch("ddgs.DDGS") as client, track_collector() as health:

@@ -258,6 +258,10 @@ def keyword_filter(event: HackathonEvent) -> bool:
         logger.info("Scartato evento verificato: %s — %s", event.title[:80], exclusion_reason)
         return False
 
+    # Starfield's format badge distinguishes online-only events from hybrid ones.
+    if event.source == "lablab" and event.location.strip().casefold() == "online":
+        return False
+
     # Step 0b: blacklist manuale → scarta subito se titolo/descrizione combaciano
     for b in _BLACKLIST:
         if b in text_lower:

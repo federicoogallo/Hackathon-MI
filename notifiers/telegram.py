@@ -8,11 +8,11 @@ import logging
 from datetime import datetime
 from html import escape
 from typing import Any
-from urllib.parse import urlparse
 
 import requests
 
 import config
+from utils.event_urls import is_event_url
 from utils.scan_metrics import alert_message, alert_subject, is_notable
 
 logger = logging.getLogger(__name__)
@@ -231,6 +231,10 @@ def _format_source_health(runs: list[dict]) -> list[str]:
         names = groups.get(status, [])
         if names:
             lines.append(f"{label} ({len(names)}): {_escape_html(', '.join(sorted(names)))}")
+    invalid_links = sorted(str(run["name"]) for run in runs
+                           if any(issue.get("kind") == "invalid_url" for issue in run.get("issues", [])))
+    if invalid_links:
+        lines.append(f"<i>Link non validi esclusi da {_escape_html(', '.join(invalid_links))}.</i>")
     return lines
 
 
@@ -289,14 +293,7 @@ def _format_duration(seconds: float) -> str:
 
 def _safe_http_url(value: str) -> str:
     value = value.strip()
-    try:
-        parsed = urlparse(value)
-        valid = parsed.scheme in {"http", "https"} and parsed.hostname and not parsed.username
-    except ValueError:
-        return ""
-    if valid and not any(char.isspace() for char in value):
-        return value
-    return ""
+    return value if is_event_url(value) else ""
 
 
 def _escape_html(text: str) -> str:

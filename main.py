@@ -77,6 +77,7 @@ from utils.collector_health import CollectorHealth, record_issue, track_collecto
 from utils.event_identity import deduplicate_events, deduplicate_event_dicts
 from utils.candidate_audit import CandidateAudit
 from utils.event_dates import event_temporal_status
+from utils.event_urls import is_event_url
 from utils import data_contracts, scan_metrics
 from utils.data_contracts import DataContractError
 from utils.provenance import pipeline_commit, scan_id
@@ -564,11 +565,28 @@ def _safe_collect(
     started = perf_counter()
     with track_collector() as health:
         try:
-            events = collector.collect() or []
+            events = _validate_collected_links(collector.collect() or [])
         except Exception as e:
             record_issue("exception", type(e).__name__)
             events = []
     return events, health, perf_counter() - started
+
+
+def _validate_collected_links(events: list[HackathonEvent]) -> list[HackathonEvent]:
+    """Only filter fresh input. Even a duplicate can add an alias to the archive."""
+    valid = []
+    bad_aliases = 0
+    for event in events:
+        if not is_event_url(event.url):
+            continue
+        aliases = [url for url in event.alternate_urls if is_event_url(url)]
+        bad_aliases += len(event.alternate_urls) - len(aliases)
+        event.alternate_urls = aliases
+        valid.append(event)
+    rejected = len(events) - len(valid)
+    if rejected or bad_aliases:
+        record_issue("invalid_url", f"Skipped {rejected} records and {bad_aliases} invalid aliases")
+    return valid
 
 
 def _event_is_upcoming_dict(e: dict) -> bool:

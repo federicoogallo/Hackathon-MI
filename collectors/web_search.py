@@ -1,4 +1,4 @@
-"""Collector Web Search - meta-aggregatore via DuckDuckGo (ddgs).
+"""Collector Web Search - meta-aggregatore via DDGS.
 
 Cerca "hackathon Milano" e varianti, completamente gratuito
 e senza bisogno di API key. Sostituisce il Google CSE.
@@ -14,6 +14,7 @@ from datetime import date
 from models import BaseCollector, HackathonEvent
 from utils.collector_health import record_issue, record_success
 from utils.event_evidence import enrich_event_evidence, is_promising_result
+from utils.event_urls import is_event_url
 
 logger = logging.getLogger(__name__)
 
@@ -154,7 +155,7 @@ class WebSearchCollector(BaseCollector):
         return all_events
 
     def _search(self, query: str, seen_urls: set[str]) -> list[HackathonEvent]:
-        """Esegue una singola query su DuckDuckGo."""
+        """Esegue una singola query sui motori di ricerca configurati."""
         try:
             from ddgs import DDGS
 
@@ -180,9 +181,16 @@ class WebSearchCollector(BaseCollector):
 
         events: list[HackathonEvent] = []
 
+        rejected = 0
         for item in results:
-            url = item.get("href", "").strip()
-            if not url or url in seen_urls:
+            href = item.get("href") if isinstance(item, dict) else None
+            url = href.strip() if isinstance(href, str) else ""
+            if url.startswith("//"):
+                url = "https:" + url
+            if not is_event_url(url):
+                rejected += 1
+                continue
+            if url in seen_urls:
                 continue
 
             # Filtra URL rumorosi (post social, listing, profili, articoli)
@@ -190,22 +198,23 @@ class WebSearchCollector(BaseCollector):
                 logger.debug("Scartato URL rumoroso: %s", url)
                 continue
 
-            seen_urls.add(url)
+            title = item.get("title")
+            body = item.get("body")
 
-            title = item.get("title", "").strip()
-            body = item.get("body", "").strip()
-
-            if not title:
+            if not isinstance(title, str) or not title.strip():
                 continue
 
+            seen_urls.add(url)
             events.append(HackathonEvent(
-                title=title,
+                title=title.strip(),
                 url=url,
                 source=self.name,
-                description=body,
+                description=body.strip() if isinstance(body, str) else "",
                 location="",  # Non sappiamo la location reale
             ))
 
+        if rejected:
+            record_issue("invalid_url", f"Skipped {rejected} invalid search links")
         return events
 
 

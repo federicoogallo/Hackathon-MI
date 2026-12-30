@@ -80,7 +80,7 @@ def event_exclusion_reason(url: str) -> str | None:
     # These are aliases and project subpages of AI Agent Olympics, 19–20 May 2026.
     if (
         host in {"lu.ma", "luma.com"} and path == "/5fxlxfl5"
-        or host == "lablab.ai" and (
+        or host in {"lablab.ai", "starfieldlabs.ai"} and (
             path == _MILAN_AI_WEEK_PATH or path.startswith(_MILAN_AI_WEEK_PATH + "/")
         )
         or host in {"eventbrite.com", "eventbrite.it"}

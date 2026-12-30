@@ -13,10 +13,10 @@ import math
 import re
 from datetime import date
 from typing import Any, Iterable
-from urllib.parse import urlsplit
 
 from models import HackathonEvent
 from utils.event_dates import event_temporal_status
+from utils.event_urls import is_event_url
 
 # Hard ceiling; main.ALIAS_WARNING_LIMIT (10) only warns. Every alias is an
 # identity key, so a record far above it has absorbed unrelated pages.
@@ -44,16 +44,6 @@ class DataContractError(RuntimeError):
         shown = "; ".join(violations[:5])
         more = f" (+{len(violations) - 5})" if len(violations) > 5 else ""
         super().__init__(f"{len(violations)} violazioni dei contratti sui dati: {shown}{more}")
-
-
-def _http_url(value: Any) -> bool:
-    if not isinstance(value, str):
-        return False
-    try:
-        parts = urlsplit(value)
-    except ValueError:
-        return False
-    return parts.scheme in {"http", "https"} and bool(parts.netloc)
 
 
 def _type_ok(value: Any, kind: type) -> bool:
@@ -96,8 +86,8 @@ def record_problems(item: Any, label: str) -> list[str]:
 
     if not item["title"].strip():
         problems.append(f"{label}: titolo vuoto")
-    if not _http_url(item["url"]):
-        problems.append(f"{label}: URL non http(s)")
+    if not is_event_url(item["url"]):
+        problems.append(f"{label}: URL evento non valido")
     elif not _ID.fullmatch(item["id"]) or item["id"] != HackathonEvent(title="", url=item["url"], source="").id:
         problems.append(f"{label}: id diverso dall'hash dell'URL")
     if not 0 <= item["confidence"] <= 1:
@@ -105,8 +95,8 @@ def record_problems(item: Any, label: str) -> list[str]:
     if item["review_status"] not in REVIEW_STATUSES:
         problems.append(f"{label}: review_status sconosciuto '{item['review_status'][:30]}'")
     aliases = item["alternate_urls"]
-    if not all(_http_url(url) for url in aliases):
-        problems.append(f"{label}: URL alternativo non http(s)")
+    if not all(is_event_url(url) for url in aliases):
+        problems.append(f"{label}: URL alternativo non valido")
     if len(aliases) > ALIAS_LIMIT:
         problems.append(f"{label}: {len(aliases)} URL alternativi (limite {ALIAS_LIMIT})")
     return problems

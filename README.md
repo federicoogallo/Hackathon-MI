@@ -115,7 +115,7 @@ This inventory matches `main.py::get_collectors`. Methods describe the implement
 |---|--------|--------|-------|
 | 1 | **Eventbrite** | Authorized organization API | Optional token + organization IDs; global search was retired |
 | 2 | **Eventbrite Web** | HTML scraping (JSON-LD) | JSON-LD fallback without an API key |
-| 3 | **Web Search (DDG)** | DuckDuckGo DDGS | Current/next-year queries, university associations and organizer searches; up to 8 official-page checks per scan |
+| 3 | **Web Search** | DDGS multi-engine search | Current/next-year queries, university associations and organizer searches; up to 8 official-page checks per scan |
 | 4 | **InnovUp** | HTML scraping | innovup.net/eventi |
 | 5 | **Luma** | `__NEXT_DATA__` JSON + HTML fallback | luma.com Milan calendar; historical lu.ma URLs remain compatible |
 | 6 | **Devpost** | Public listing API | Milan/Italy queries; unrelated fuzzy suggestions excluded |
@@ -145,7 +145,7 @@ This inventory matches `main.py::get_collectors`. Methods describe the implement
 | 20 | **Devfolio** | `__NEXT_DATA__` + HTML fallback | Platform listings with an Italy geo-filter |
 | 21 | **ChallengeRocket** | HTML scraping | EU/CEE hackathons + challenges |
 | 22 | **Unstop** | Public catalog API | Milan/Italy search terms; explicit foreign and online venues excluded |
-| 23 | **Lablab.ai** | `__NEXT_DATA__` + HTML | AI hackathons — LLM filters for Milan relevance |
+| 23 | **Starfield Labs** (formerly Lablab.ai) | HTML event cards | Active hackathons only. Online-only cards are filtered before classification. The source ID remains `lablab`. |
 
 #### Institutional Sources
 

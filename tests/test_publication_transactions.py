@@ -5,6 +5,7 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import pytest
@@ -127,3 +128,61 @@ def test_pipeline_rolls_back_catalog_when_queue_save_fails(tmp_path, monkeypatch
     [record] = scan_metrics.load_history()
     assert record["status"] == "crashed"
     assert json.loads((tmp_path / "last_report.json").read_text())["status"] == "crashed"
+
+
+def test_bad_collector_links_cannot_block_valid_publications_or_pollute_aliases(tmp_path, monkeypatch):
+    import main
+
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(main, "_now", lambda: datetime(2026, 12, 17, tzinfo=timezone.utc))
+
+    def event(title, url, **fields):
+        return HackathonEvent(title=title, url=url, source="web_search", location="Milano",
+                              date_str="2027-03-06", date_source="event", **fields)
+
+    stored = event("Orbit Hackathon Milano", "https://example.org/orbit", is_hackathon=True,
+                   confidence=0.95, review_status="ai_verified")
+    write_json(config.EVENTS_FILE, {"events": [stored.to_dict()]})
+    alias = "https://example.org/aurora-info"
+    new = event("Aurora Hackathon Milano", "https://example.org/aurora",
+                alternate_urls=[alias, "/broken-alias"])
+    pending = event("Laguna Hackathon Milano", "https://example.org/laguna",
+                    alternate_urls=["javascript:bad"])
+    batch = [event(stored.title, "/broken-duplicate"), new, pending,
+             event("Bosco Hackathon Milano", "mailto:bad@example.org")]
+    source = SimpleNamespace(name="web_search", collect=lambda: batch)
+    monkeypatch.setattr(main, "get_collectors", lambda: [source])
+
+    def classify(events):
+        by_url = {item.url: item for item in events}
+        assert set(by_url) == {new.url, pending.url}
+        assert by_url[new.url].alternate_urls == [alias]
+        assert by_url[pending.url].alternate_urls == []
+        by_url[pending.url].classification_status = "insufficient_evidence"
+        confirmed = by_url[new.url]
+        confirmed.is_hackathon = True
+        confirmed.classification_status = "confirmed"
+        confirmed.review_status = "ai_verified"
+        confirmed.confidence = 0.97
+        return [confirmed], 1
+
+    with (
+        patch("filters.keyword_filter.datetime") as keyword_clock,
+        patch("main.llm_filter", side_effect=classify),
+        patch("main.llm_dedup", side_effect=lambda events: events),
+        patch("main.generate_html"), patch("main.generate_readme_table"),
+        patch("main.notify_run_summary") as notify,
+    ):
+        keyword_clock.now.return_value = main._now()
+        main.run_pipeline()
+
+    archive = read_json(config.EVENTS_FILE)["events"]
+    assert {item["url"]: item["alternate_urls"] for item in archive} == {stored.url: [], new.url: [alias]}
+    [queued] = read_json(config.REVIEW_QUEUE_FILE)["candidates"]
+    assert queued["url"] == pending.url and queued["alternate_urls"] == []
+    summary = notify.call_args.kwargs
+    [preview] = summary["events"]
+    assert preview.url == new.url and preview.alternate_urls == [alias]
+    [run] = summary["collector_runs"]
+    assert run["status"] == summary["scan_status"] == "degraded"
+    assert {issue["kind"] for issue in run["issues"]} == {"invalid_url"}

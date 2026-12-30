@@ -51,6 +51,20 @@ def test_real_fuzzy_title_variant_still_matches():
     left = event("PoliHack Milano 2026 Hackathon")
     right = event("PoliHack Milano 2026 Hackathon Edition", url="https://other.org/ph")
     assert same_event(left, right)
+    assert same_event(right, left)
+    assert len(deduplicate_events([right, left])) == 1
+
+
+def test_one_way_fuzzy_match_cannot_abort_a_scan_or_merge_distinct_events():
+    # SequenceMatcher crosses the threshold in only one direction. The initial
+    # lookup and the evidence merge compare the same pair in opposite orders.
+    health = event("PoliMi Health Hackathon Milano", url="https://example.org/a")
+    tech = event("PoliMi Tech Hackathon Milano", url="https://example.org/b")
+    for left, right in permutations([health, tech]):
+        assert [item.url for item in deduplicate_events([left, right])] == [health.url, tech.url]
+        assert not same_event(left, right)
+        with pytest.raises(ValueError, match="unrelated"):
+            merge_event_evidence(left, right)
 
 
 def test_official_and_editorial_wikimedia_records_match():

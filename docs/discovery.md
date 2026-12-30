@@ -7,7 +7,7 @@ The monitor searches for in-person hackathons in Milan and the surrounding monit
 1. Collect source records in parallel. Search queries use the current and following year and include university associations and organizers.
 2. Inspect at most eight promising search results on known official domains. The budget rotates daily, with space reserved for community announcements. Other domains and social results remain snippet candidates. Fetching does not execute JavaScript, authenticate or bypass access controls.
 3. Bind structured `Event` evidence to the candidate's identity before accepting dates or venues. Article publication timestamps go to `published_at`; they never substitute for event dates. Missing facts remain missing.
-4. Merge compatible same-event records before filtering, independently of collector completion order. Similar generic descriptions are insufficient; contradictory dates or editions prevent a merge. The URL-based ID cannot store simultaneous editions on the exact same URL: one complete record of the latest explicit edition is retained, without importing the earlier edition's details.
+4. Merge compatible records before filtering, independently of collector completion order. A fuzzy title match must meet the threshold in both directions. Contradictory dates or editions prevent a merge. When two editions reuse one URL, the latest explicit edition keeps its own details.
 5. Apply manual rejections, keyword/date checks, validated LLM classification and deterministic quality gates. A model can classify or select existing source facts; it cannot invent factual fields or force a duplicate merge without matching identity.
 6. Keep uncertain, insufficient-evidence and failed-classification candidates in review. Previously collected facts survive a weaker rediscovery. Decisions and known event expiry remove pending entries; undated entries expire after 60 days from first queueing.
 
@@ -33,6 +33,8 @@ HTTP errors are tracked even when a collector handles them and returns an empty 
 The report separates `attempted_at`, `classification_completed`, `classification_errors` and candidate-stage counts. A partial classification failure does not prevent valid results from continuing, but marks the report degraded. A total source/classifier failure does not advance the archive's previous successful check timestamp.
 
 Telegram lists partial sources separately from blocked, failed and disabled ones. A partial source may still contribute valid candidates. The exact DDGS empty-result exception is treated as a query without matches; transport errors, timeouts and rate limits remain failures.
+
+Search results need a usable destination before any page checks. Each collector also validates incoming links before deduplication. An invalid primary URL drops that record. Invalid aliases are discarded individually. The report records counts under `invalid_url` and Telegram names the affected sources. The final checks still block publication if invalid links reach the proposed archive or review queue.
 
 Check the live integrations without invoking classification, modifying the catalog or sending messages:
 
