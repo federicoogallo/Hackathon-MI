@@ -17,7 +17,7 @@ The source count describes implemented integrations, not a guarantee that all so
 
 <!-- HACKATHON_TABLE_START -->
 
-> **6 hackathons** coming up in Milan · Last updated: Dec 30, 2026 13:14 CET
+> **7 hackathons** coming up in Milan · Last updated: Dec 31, 2026 19:29 CET
 >
 > **[View the full website](https://hackathon-milano.vercel.app/)** for search, filters and details.
 
@@ -25,10 +25,11 @@ The source count describes implemented integrations, not a guarantee that all so
 | --- | --- | --- | --- |
 | [Draki Pink Hackathon](https://luma.com/4pbizisk) | 6 Mar 2027 | Milano | Draki su Luma |
 | [Sphere Milano 2027 · Luma](https://luma.com/z545paaq) | To verify | Palazzo Bovara, Milano, Lombardia, IT | Web search |
-| [Mage-OS Hackathon Cusano Milanino](https://www.eventbrite.com/e/mage-os-hackathon-cusano-milanino-tickets-2004670240654) | To verify | 39 Via G. Zucchi, Cusano Milanino | Eventbrite |
-| [Ultimi giorni per candidarsi all'hackathon Sphere Milano 2027](https://www.unimib.it/news/ultimi-giorni-candidarsi-allhackathon-sphere-milano-2027) | To verify | To verify | Web search |
 | [HSIL Hackathon 2027 - Milano - 16-17 apr 2027, Milano](https://prossimohackathon.it/eventi/hsil-hackathon-2027-milano/) | To verify | To verify | Web search |
+| [Mage-OS Hackathon Cusano Milanino](https://www.eventbrite.com/e/mage-os-hackathon-cusano-milanino-tickets-2004670240654) | To verify | 39 Via G. Zucchi, Cusano Milanino | Eventbrite |
 | [Legacy Modernization Hackathon](https://www.meetup.com/master-the-vibe-milan/events/318004729/?eventOrigin=group_upcoming_events) | To verify | To verify | Meetup |
+| [Ultimi giorni per candidarsi all'hackathon Sphere Milano 2027](https://www.unimib.it/news/ultimi-giorni-candidarsi-allhackathon-sphere-milano-2027) | To verify | To verify | Web search |
+| [Built in a Day: Future of Health Hackathon](https://lu.ma/v306zvrj) | To verify | 21 House of Stories Navigli, Via Ascanio Sforza, 7, 20136 Milano MI, Italia | Luma |
 
 <!-- HACKATHON_TABLE_END -->
 

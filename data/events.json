@@ -1,6 +1,32 @@
 {
-  "last_check": "2026-12-29T19:30:36.485911+01:00",
+  "last_check": "2026-12-31T19:24:28.726390+01:00",
   "events": [
+    {
+      "id": "1d49f8f445eb5f0557bf126b6394837d95bff8fa5eabc8cc866c03b1c054f42a",
+      "title": "Draki Pink Hackathon lV",
+      "url": "https://luma.com/4pbizisk",
+      "source": "luma",
+      "description": "Draki Pink Hackathon\nMarch 6, 2027 · Milano",
+      "date_str": "2027-03-06T10:00:00.000+01:00 — 2027-03-06T18:00:00.000+01:00",
+      "location": "Milan, Lombardy, IT",
+      "organizer": "Draki",
+      "is_hackathon": true,
+      "confidence": 0.98,
+      "review_status": "ai_verified",
+      "review_reason": "Hackathon specific, future date 6 March 2027, physical location Milan",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-30T12:13:58.051480+00:00",
+      "published_at": "",
+      "date_source": "event_jsonld",
+      "classification_status": "confirmed",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-30T12:13:58+00:00",
+        "pipeline_commit": "55144c9742957f1925a1fb61e8220a86642c280f"
+      }
+    },
     {
       "id": "b1c8fe45c68a238141e98960381714389d7bce90bde46dac3c7409fc5250e1e3",
       "title": "Sphere Milano 2027 · Luma",
@@ -27,6 +53,32 @@
         "prompt_version": "b59b713f075f",
         "classified_at": "2026-12-02T08:33:00+00:00",
         "pipeline_commit": "07f1bd7a8849d7f1ec92100e18ae139a973a8ae2"
+      }
+    },
+    {
+      "id": "04003510b9ea74ea8991b81010d5c1c664be17c3c1a25ea4ec950729ff42c375",
+      "title": "HSIL Hackathon 2027 - Milano - 16-17 apr 2027, Milano",
+      "url": "https://prossimohackathon.it/eventi/hsil-hackathon-2027-milano/",
+      "source": "web_search",
+      "description": "Quando 16-17 apr 2027 Calendario Dove Cascina Triulza, MIND Milano Innovation District, Milano Mappa Scadenza 30 gen 2027 · Candidature su selezione Per chi Aperto a tutti: studenti, ricercatori, medici e operatori sanitari, sviluppatori, designer, imprenditori; da soli o in squadra (3-5 consigliati). Escluse le aziende già costituite",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
+      "is_hackathon": true,
+      "confidence": 0.96,
+      "review_status": "ai_verified",
+      "review_reason": "Hackathon specific, future (16-17 Apr 2027), physical venue in Milano (Cascina Triulza, MIND Milano Innovation District)",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-29T18:30:54.375018+00:00",
+      "published_at": "",
+      "date_source": "",
+      "classification_status": "confirmed",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-29T18:34:23+00:00",
+        "pipeline_commit": "40b13bbcc60394d95529bacdc612fc927a7f59e0"
       }
     },
     {
@@ -58,58 +110,6 @@
       }
     },
     {
-      "id": "93ce84c55f271febc84a8762b09b66b1384fea0300ecec972c0f534a7a7f9b47",
-      "title": "Ultimi giorni per candidarsi all'hackathon Sphere Milano 2027",
-      "url": "https://www.unimib.it/news/ultimi-giorni-candidarsi-allhackathon-sphere-milano-2027",
-      "source": "web_search",
-      "description": "4 days ago · L'evento si terrà venerdì 15 gennaio 2027 a Milano, a Palazzo Bovara (corso Venezia 51): i partecipanti lavoreranno in team su una sfida reale portata da un’azienda, affiancato da mentor e da un referente aziendale. In serata, i progetti saranno presentati a una giuria di founder e corporate leader.",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": true,
-      "confidence": 0.97,
-      "review_status": "ai_verified",
-      "review_reason": "Hackathon con data futura 15 gennaio 2027, location specifica a Milano, formato di building in team",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-12-22T17:50:55.118596+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "confirmed",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-22T17:55:58+00:00",
-        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
-      }
-    },
-    {
-      "id": "04003510b9ea74ea8991b81010d5c1c664be17c3c1a25ea4ec950729ff42c375",
-      "title": "HSIL Hackathon 2027 - Milano - 16-17 apr 2027, Milano",
-      "url": "https://prossimohackathon.it/eventi/hsil-hackathon-2027-milano/",
-      "source": "web_search",
-      "description": "Quando 16-17 apr 2027 Calendario Dove Cascina Triulza, MIND Milano Innovation District, Milano Mappa Scadenza 30 gen 2027 · Candidature su selezione Per chi Aperto a tutti: studenti, ricercatori, medici e operatori sanitari, sviluppatori, designer, imprenditori; da soli o in squadra (3-5 consigliati). Escluse le aziende già costituite",
-      "date_str": "",
-      "location": "",
-      "organizer": "",
-      "is_hackathon": true,
-      "confidence": 0.96,
-      "review_status": "ai_verified",
-      "review_reason": "Hackathon specific, future (16-17 Apr 2027), physical venue in Milano (Cascina Triulza, MIND Milano Innovation District)",
-      "reviewed_at": "",
-      "alternate_urls": [],
-      "discovered_at": "2026-12-29T18:30:54.375018+00:00",
-      "published_at": "",
-      "date_source": "",
-      "classification_status": "confirmed",
-      "provenance": {
-        "model": "openai/gpt-oss-120b",
-        "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-29T18:34:23+00:00",
-        "pipeline_commit": "40b13bbcc60394d95529bacdc612fc927a7f59e0"
-      }
-    },
-    {
       "id": "01bb3312bc602554ce70450f322dab33546bff44466579e72b74c27fcfa0c298",
       "title": "Legacy Modernization Hackathon",
       "url": "https://www.meetup.com/master-the-vibe-milan/events/318004729/?eventOrigin=group_upcoming_events",
@@ -136,29 +136,55 @@
       }
     },
     {
-      "id": "1d49f8f445eb5f0557bf126b6394837d95bff8fa5eabc8cc866c03b1c054f42a",
-      "title": "Draki Pink Hackathon lV",
-      "url": "https://luma.com/4pbizisk",
-      "source": "luma",
-      "description": "Draki Pink Hackathon\nMarch 6, 2027 · Milano",
-      "date_str": "2027-03-06T10:00:00.000+01:00 — 2027-03-06T18:00:00.000+01:00",
-      "location": "Milan, Lombardy, IT",
-      "organizer": "Draki",
+      "id": "93ce84c55f271febc84a8762b09b66b1384fea0300ecec972c0f534a7a7f9b47",
+      "title": "Ultimi giorni per candidarsi all'hackathon Sphere Milano 2027",
+      "url": "https://www.unimib.it/news/ultimi-giorni-candidarsi-allhackathon-sphere-milano-2027",
+      "source": "web_search",
+      "description": "4 days ago · L'evento si terrà venerdì 15 gennaio 2027 a Milano, a Palazzo Bovara (corso Venezia 51): i partecipanti lavoreranno in team su una sfida reale portata da un’azienda, affiancato da mentor e da un referente aziendale. In serata, i progetti saranno presentati a una giuria di founder e corporate leader.",
+      "date_str": "",
+      "location": "",
+      "organizer": "",
       "is_hackathon": true,
-      "confidence": 0.98,
+      "confidence": 0.97,
       "review_status": "ai_verified",
-      "review_reason": "Hackathon specific, future date 6 March 2027, physical location Milan",
+      "review_reason": "Hackathon con data futura 15 gennaio 2027, location specifica a Milano, formato di building in team",
       "reviewed_at": "",
       "alternate_urls": [],
-      "discovered_at": "2026-12-30T12:13:58.051480+00:00",
+      "discovered_at": "2026-12-22T17:50:55.118596+00:00",
       "published_at": "",
-      "date_source": "event_jsonld",
+      "date_source": "",
       "classification_status": "confirmed",
       "provenance": {
         "model": "openai/gpt-oss-120b",
         "prompt_version": "b59b713f075f",
-        "classified_at": "2026-12-30T12:13:58+00:00",
-        "pipeline_commit": "55144c9742957f1925a1fb61e8220a86642c280f"
+        "classified_at": "2026-12-22T17:55:58+00:00",
+        "pipeline_commit": "a63ea277fa976eb3e8efe7c1550f56f0dc9c5b9c"
+      }
+    },
+    {
+      "id": "8e76324ca157b72a09ae71490616e76909e0ca070acf51609aa6a26579395beb",
+      "title": "Built in a Day: Future of Health Hackathon",
+      "url": "https://lu.ma/v306zvrj",
+      "source": "luma",
+      "description": "",
+      "date_str": "2027-01-30T09:30:00.000Z — 2027-01-30T16:30:00.000Z",
+      "location": "21 House of Stories Navigli, Via Ascanio Sforza, 7, 20136 Milano MI, Italia",
+      "organizer": "",
+      "is_hackathon": true,
+      "confidence": 0.99,
+      "review_status": "ai_verified",
+      "review_reason": "Hackathon specifico con data futura 30/01/2027 e location fisica a Milano",
+      "reviewed_at": "",
+      "alternate_urls": [],
+      "discovered_at": "2026-12-31T18:24:29.048938+00:00",
+      "published_at": "",
+      "date_source": "event_api",
+      "classification_status": "confirmed",
+      "provenance": {
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "b59b713f075f",
+        "classified_at": "2026-12-31T18:28:18+00:00",
+        "pipeline_commit": "60157aa864f6a516097b57e17b5bafc806eb388e"
       }
     }
   ]
